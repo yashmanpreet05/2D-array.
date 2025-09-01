@@ -4,7 +4,7 @@ int main()
 {
     int a[3][3];
     int rowsum;
-    cout<<"yashman preet singh:";
+    cout<<"hello";
     for(int i=0;i<3;i++)
     {
         for(int j=0;j<3;j++)
@@ -29,4 +29,5 @@ int main()
         cout<<"the sum of 2 D array is:"<<rowsum<<endl;
     }
     return 0;
+
 }
